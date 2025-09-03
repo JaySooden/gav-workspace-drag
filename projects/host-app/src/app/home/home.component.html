@@ -1,0 +1,26 @@
+<h1>List of Components from Host</h1>
+
+<div class="table-container">
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Created On</th>
+        <th>Status</th>
+        <th>Engagement ID</th>
+        <th>Version</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let row of componentsdata">
+        <td>{{ row.id }}</td>
+        <td>{{ row.name }}</td>
+        <td>{{ row.createdOn }}</td>
+        <td>{{ row.status }}</td>
+        <td>{{ row.engagementId }}</td>
+        <td>{{ row.version }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

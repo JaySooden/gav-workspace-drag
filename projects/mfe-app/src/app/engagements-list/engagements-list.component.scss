@@ -1,0 +1,38 @@
+.table-container {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+  max-width: 100%;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+thead {
+  background-color: #f3f4f6;
+  position: sticky;
+  top: 0;
+}
+
+th, td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f9fafb;   /* striped effect */
+}
+
+tbody tr:hover {
+  background-color: #eef2ff;   /* hover highlight */
+}
+
+th {
+  font-weight: 600;
+  color: #111827;
+}

@@ -1,0 +1,34 @@
+<ol>
+    <li>Need to integrate MFE with HOST</li>
+    <li>Need to establish communication between HOST and MFE</li>
+    <li>Need to implement MFE in various technology such as Reach JS, Vue JS etc.</li>
+</ol>
+<h1>Thank you for watching my videos!</h1>
+
+
+<h1>List of Engagements</h1>
+
+<div class="table-container">
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Created On</th>
+        <th>Status</th>
+        <th>Engagement ID</th>
+        <th>Version</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let row of engagementdata">
+        <td>{{ row.id }}</td>
+        <td>{{ row.name }}</td>
+        <td>{{ row.createdOn }}</td>
+        <td>{{ row.status }}</td>
+        <td>{{ row.engagementId }}</td>
+        <td>{{ row.version }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
