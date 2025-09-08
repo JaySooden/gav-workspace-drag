@@ -6,7 +6,7 @@ import { EngagementsListComponent } from './engagements-list/engagements-list.co
 
 
 const routes: Routes = [
-  {path: '', redirectTo: '/todo-list', pathMatch: 'full'},
+  {path: '', redirectTo: '/engagements-list', pathMatch: 'full'},
   {path: 'engagements-list', component: TodoListComponent},
   // {path: 'engagements-list', component: EngagementsListComponent}
 
