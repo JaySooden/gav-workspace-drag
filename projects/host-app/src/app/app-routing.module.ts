@@ -17,18 +17,96 @@ const routes: Routes = [
         exposedModule: "./TodoListModule"
       }).then(m => m.TodoListModule).catch(err => console.log(err));
     }
+  },
+  // Routes for quadrant outlets
+  {
+    path: 'mfe/todo-list',
+    outlet: 'quadrant1',
+    loadChildren: () => {
+      return loadRemoteModule({
+        remoteEntry: MFE_APP_URL,
+        remoteName: "mfeApp",
+        exposedModule: "./TodoListModule"
+      }).then(m => m.TodoListModule).catch(err => console.log(err));
+    }
+  },
+  {
+    path: 'mfe/todo-list',
+    outlet: 'quadrant2',
+    loadChildren: () => {
+      return loadRemoteModule({
+        remoteEntry: MFE_APP_URL,
+        remoteName: "mfeApp",
+        exposedModule: "./TodoListModule"
+      }).then(m => m.TodoListModule).catch(err => console.log(err));
+    }
+  },
+  {
+    path: 'mfe/todo-list',
+    outlet: 'quadrant3',
+    loadChildren: () => {
+      return loadRemoteModule({
+        remoteEntry: MFE_APP_URL,
+        remoteName: "mfeApp",
+        exposedModule: "./TodoListModule"
+      }).then(m => m.TodoListModule).catch(err => console.log(err));
+    }
+  },
+  {
+    path: 'mfe/todo-list',
+    outlet: 'quadrant4',
+    loadChildren: () => {
+      return loadRemoteModule({
+        remoteEntry: MFE_APP_URL,
+        remoteName: "mfeApp",
+        exposedModule: "./TodoListModule"
+      }).then(m => m.TodoListModule).catch(err => console.log(err));
+    }
+  },
+  {
+    path: 'mfe/engagements-list',
+    outlet: 'quadrant1',
+    loadChildren: () => {
+      return loadRemoteModule({
+        remoteEntry: MFE_APP_URL,
+        remoteName: "mfeApp",
+        exposedModule: "./EngagementsListModule"
+      }).then(m => m.EngagementsListModule).catch(err => console.log(err));
+    }
+  },
+  {
+    path: 'mfe/engagements-list',
+    outlet: 'quadrant2',
+    loadChildren: () => {
+      return loadRemoteModule({
+        remoteEntry: MFE_APP_URL,
+        remoteName: "mfeApp",
+        exposedModule: "./EngagementsListModule"
+      }).then(m => m.EngagementsListModule).catch(err => console.log(err));
+    }
+  },
+  {
+    path: 'mfe/engagements-list',
+    outlet: 'quadrant3',
+    loadChildren: () => {
+      return loadRemoteModule({
+        remoteEntry: MFE_APP_URL,
+        remoteName: "mfeApp",
+        exposedModule: "./EngagementsListModule"
+      }).then(m => m.EngagementsListModule).catch(err => console.log(err));
+    }
+  },
+  {
+    path: 'mfe/engagements-list',
+    outlet: 'quadrant4',
+    loadChildren: () => {
+      return loadRemoteModule({
+        remoteEntry: MFE_APP_URL,
+        remoteName: "mfeApp",
+        exposedModule: "./EngagementsListModule"
+      }).then(m => m.EngagementsListModule).catch(err => console.log(err));
+    }
   }
-  //,
-  //   {
-  //   path: 'engagements-list', 
-  //   loadChildren: () => {
-  //     return loadRemoteModule({
-  //       remoteEntry: MFE_APP_URL,
-  //       remoteName: "mfeApp",
-  //       exposedModule: "./EngagementsListModule"
-  //     }).then(m => m.EngagementsListModule).catch(err => console.log(err));
-  //   }
-  // }
 ];
 
 @NgModule({

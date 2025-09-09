@@ -1,6 +1,38 @@
+
 <h1>This is HOST Application.</h1>
 <br />
 <a routerLink='/Components-list'>Components List</a>&nbsp;&nbsp;
 <a routerLink='/engagements-list'>Engagements List</a>
 <!-- <a routerLink='/engagements-list'>Todo List</a> -->
-<router-outlet></router-outlet>
+
+<div class="quadrants-container">
+  <div class="quadrant" id="quadrant-1" (drop)="onDrop($event, 1)" (dragover)="onDragOver($event)">
+    <span *ngIf="!quadrantContent[1]">Quadrant 1</span>
+    <div *ngIf="quadrantContent[1]" class="mfe-container">
+      <router-outlet name="quadrant1"></router-outlet>
+    </div>
+  </div>
+  <div class="quadrant" id="quadrant-2" (drop)="onDrop($event, 2)" (dragover)="onDragOver($event)">
+    <span *ngIf="!quadrantContent[2]">Quadrant 2</span>
+    <div *ngIf="quadrantContent[2]" class="mfe-container">
+      <router-outlet name="quadrant2"></router-outlet>
+    </div>
+  </div>
+  <div class="quadrant" id="quadrant-3" (drop)="onDrop($event, 3)" (dragover)="onDragOver($event)">
+    <span *ngIf="!quadrantContent[3]">Quadrant 3</span>
+    <div *ngIf="quadrantContent[3]" class="mfe-container">
+      <router-outlet name="quadrant3"></router-outlet>
+    </div>
+  </div>
+  <div class="quadrant" id="quadrant-4" (drop)="onDrop($event, 4)" (dragover)="onDragOver($event)">
+    <span *ngIf="!quadrantContent[4]">Quadrant 4</span>
+    <div *ngIf="quadrantContent[4]" class="mfe-container">
+      <router-outlet name="quadrant4"></router-outlet>
+    </div>
+  </div>
+</div><div class="mfe-drag" draggable="true" (dragstart)="onDragStart($event)">
+  <div>Drag MFE App Here</div>
+  <select [(ngModel)]="selectedMfe">
+    <option *ngFor="let mfe of mfeTypes" [value]="mfe.id">{{ mfe.name }}</option>
+  </select>
+</div>
